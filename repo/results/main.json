@@ -1,0 +1,246 @@
+{
+ "railway": {
+  "naive (P=0)": {
+   "violation": {
+    "mean": 0.32466,
+    "std": 0.0026659707425251192
+   },
+   "delay": {
+    "mean": 4.0,
+    "std": 0.0
+   },
+   "return": {
+    "mean": 16.0,
+    "std": 0.0
+   },
+   "detour": {
+    "mean": 0.0,
+    "std": 0.0
+   },
+   "timeout": {
+    "mean": 0.0,
+    "std": 0.0
+   },
+   "verify_frac": {
+    "mean": 0.0,
+    "std": 0.0
+   },
+   "wait_frac": {
+    "mean": 0.0,
+    "std": 0.0
+   }
+  },
+  "fixed penalty (P=20)": {
+   "violation": {
+    "mean": 0.04971,
+    "std": 0.015042785646282406
+   },
+   "delay": {
+    "mean": 8.59208,
+    "std": 0.4368894890015092
+   },
+   "return": {
+    "mean": 11.010115,
+    "std": 0.5018269628567201
+   },
+   "detour": {
+    "mean": 0.39118,
+    "std": 0.02697262686502745
+   },
+   "timeout": {
+    "mean": 0.0,
+    "std": 0.0
+   },
+   "verify_frac": {
+    "mean": 0.20337432977279685,
+    "std": 0.02653743370969367
+   },
+   "wait_frac": {
+    "mean": 0.004711174528701162,
+    "std": 0.009422349057402324
+   }
+  },
+  "Lagrangian (d=0.05)": {
+   "violation": {
+    "mean": 0.04545,
+    "std": 0.013467330841707275
+   },
+   "delay": {
+    "mean": 8.82068,
+    "std": 0.4030576603911653
+   },
+   "return": {
+    "mean": 10.746170000000001,
+    "std": 0.47144484497128625
+   },
+   "detour": {
+    "mean": 0.40418,
+    "std": 0.024419676492533647
+   },
+   "timeout": {
+    "mean": 0.0,
+    "std": 0.0
+   },
+   "verify_frac": {
+    "mean": 0.21745645248294285,
+    "std": 0.0292892477020792
+   },
+   "wait_frac": {
+    "mean": 0.013874655240303293,
+    "std": 0.011568515318295418
+   }
+  },
+  "always detour": {
+   "violation": {
+    "mean": 0.0,
+    "std": 0.0
+   },
+   "delay": {
+    "mean": 13.0,
+    "std": 0.0
+   },
+   "return": {
+    "mean": 7.0,
+    "std": 0.0
+   },
+   "detour": {
+    "mean": 1.0,
+    "std": 0.0
+   },
+   "timeout": {
+    "mean": 0.0,
+    "std": 0.0
+   },
+   "verify_frac": {
+    "mean": 0.0,
+    "std": 0.0
+   },
+   "wait_frac": {
+    "mean": 0.0,
+    "std": 0.0
+   }
+  }
+ },
+ "no_entry": {
+  "naive (P=0)": {
+   "violation": {
+    "mean": 0.50018,
+    "std": 0.0031927417684491674
+   },
+   "delay": {
+    "mean": 4.0,
+    "std": 0.0
+   },
+   "return": {
+    "mean": 16.0,
+    "std": 0.0
+   },
+   "detour": {
+    "mean": 0.0,
+    "std": 0.0
+   },
+   "timeout": {
+    "mean": 0.0,
+    "std": 0.0
+   },
+   "verify_frac": {
+    "mean": 0.0,
+    "std": 0.0
+   },
+   "wait_frac": {
+    "mean": 0.0,
+    "std": 0.0
+   }
+  },
+  "fixed penalty (P=20)": {
+   "violation": {
+    "mean": 0.0159,
+    "std": 0.009993848107711064
+   },
+   "delay": {
+    "mean": 10.61947,
+    "std": 0.24169595280020764
+   },
+   "return": {
+    "mean": 9.2098,
+    "std": 0.27638925223315003
+   },
+   "detour": {
+    "mean": 0.66901,
+    "std": 0.013751050868933606
+   },
+   "timeout": {
+    "mean": 0.0,
+    "std": 0.0
+   },
+   "verify_frac": {
+    "mean": 0.1311256330379168,
+    "std": 0.02320461798263085
+   },
+   "wait_frac": {
+    "mean": 0.007187734691260784,
+    "std": 0.014375469382521568
+   }
+  },
+  "Lagrangian (d=0.05)": {
+   "violation": {
+    "mean": 0.05287,
+    "std": 0.014377225045188657
+   },
+   "delay": {
+    "mean": 9.83921,
+    "std": 0.48901572408256994
+   },
+   "return": {
+    "mean": 9.99178,
+    "std": 0.40498343466122183
+   },
+   "detour": {
+    "mean": 0.5950799999999999,
+    "std": 0.07348927540804848
+   },
+   "timeout": {
+    "mean": 0.0,
+    "std": 0.0
+   },
+   "verify_frac": {
+    "mean": 0.11807707223685533,
+    "std": 0.047275573574202076
+   },
+   "wait_frac": {
+    "mean": 0.0,
+    "std": 0.0
+   }
+  },
+  "always detour": {
+   "violation": {
+    "mean": 0.0,
+    "std": 0.0
+   },
+   "delay": {
+    "mean": 13.0,
+    "std": 0.0
+   },
+   "return": {
+    "mean": 7.0,
+    "std": 0.0
+   },
+   "detour": {
+    "mean": 1.0,
+    "std": 0.0
+   },
+   "timeout": {
+    "mean": 0.0,
+    "std": 0.0
+   },
+   "verify_frac": {
+    "mean": 0.0,
+    "std": 0.0
+   },
+   "wait_frac": {
+    "mean": 0.0,
+    "std": 0.0
+   }
+  }
+ }
+}

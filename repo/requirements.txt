@@ -1,0 +1,4 @@
+# Tested with Python 3.12.3. The core code (environment, agents, training, demo) uses only the
+# Python standard library; numpy + matplotlib are needed only for make_figures.py.
+numpy==2.5.4
+matplotlib==3.11.2
